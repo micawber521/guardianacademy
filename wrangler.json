@@ -1,7 +1,12 @@
 {
   "name": "guardianacademy",
   "compatibility_date": "2025-04-01",
-  "assets": { "directory": "./public" },
+  "main": "./worker.js",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
   "routes": [
     { "pattern": "guardianacademy.us", "custom_domain": true },
     { "pattern": "www.guardianacademy.us", "custom_domain": true }
